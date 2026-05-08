@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="About This App"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=
+                "This Pneumonia Detection application is an AI-based system developed for educational and research purposes only.\n\n
+• It uses Machine Learning models to analyze chest X-ray images.\n
+• The results shown are NOT a medical diagnosis.\n
+• Accuracy may vary depending on image quality.\n
+• This app should NOT be used as a substitute for professional medical advice.\n\n
+Always consult a qualified doctor for medical decisions."
+            android:layout_marginBottom="24dp"/>
+
+        <CheckBox
+            android:id="@+id/chkUnderstand"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="I understand and accept the above information"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnAccept"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Continue"/>
+
+    </LinearLayout>
+</ScrollView>

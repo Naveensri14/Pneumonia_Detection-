@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#F5F7FA</color>
+    <color name="black">#FF000000</color>
+    <color name="card">#FFFFFF</color>
+    <color name="green">#2E8B7F</color>
+    <color name="primary">#6C63FF</color>
+    <color name="textPrimary">#000000</color>
+    <color name="textSecondary">#666666</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">PneumoniaDetection</string>
+    <string name="gcm_defaultSenderId" translatable="false">562768647714</string>
+    <string name="google_api_key" translatable="false">AIzaSyB7xzbDROBcfPFnY8uqpoO7dKkP5tf9GUs</string>
+    <string name="google_app_id" translatable="false">1:562768647714:android:842c572815743248addc7b</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyB7xzbDROBcfPFnY8uqpoO7dKkP5tf9GUs</string>
+    <string name="google_storage_bucket" translatable="false">pneumoniadetection-45587.firebasestorage.app</string>
+    <string name="project_id" translatable="false">pneumoniadetection-45587</string>
+    <style name="Base.Theme.PneumoniaDetection" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        
+    </style>
+    <style name="Theme.PneumoniaDetection" parent="Base.Theme.PneumoniaDetection"/>
+</resources>
